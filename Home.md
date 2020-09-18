@@ -1,1 +1,3 @@
-Welcome to the documentacion-tryton-ar wiki!
+# Ideas para la 6.0
+
+# Bluprint account_ar en core
