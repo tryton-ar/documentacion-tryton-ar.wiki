@@ -140,7 +140,7 @@ Para el _IVA_ no hay cambios en las reglas de aplicación o exención por client
 
 En esta categoría entran las percepciones e impuestos internos.
 
-Es necesario clasificar estos ## tributos como:
+Es necesario clasificar estos _tributos_ como:
 * [1] Nacional
 * [2] Provincial
 * [3] Municipal
