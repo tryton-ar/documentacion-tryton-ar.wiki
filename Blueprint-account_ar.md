@@ -1,1 +1,3 @@
-# Blueprint account_ar
+# Objetivo
+
+# Propuesta
