@@ -77,7 +77,7 @@ La clase de un comprobante se obtiene según las siguientes reglas:
 
 Es decir:
 * Los emisores "Sujeto Exento" y "Responsable Monotributo" siempre emiten comprobantes clase **C**.
-* Los emisores "Responsable Inscripto" emiten comprobantes **A**, **B** o **E** según la _condición frente a IVA del cliente_.
+* Los emisores "Responsable Inscripto" emiten comprobantes **A**, **B** o **E** según la _condición frente al IVA del cliente_.
 
 La clase **M** es sustituta de la **A** para algunas empresas que recién se inscriben y son fiscalizadas por la AFIP durante un período.
 
@@ -94,10 +94,10 @@ Los datos relevantes son:
   * Autoimpresor
   * Controlador fiscal
 * WS AFIP:
-  * wsfe
-  * wsfex
-  * wsbfe
-* Comprobantes
+  * wsfe: Mercado interno
+  * wsfex: Exportación
+  * wsbfe: Bono Fiscal
+* Comprobantes:
   * Tipo de comprobante (Ej: Factura A, Factura B, etc.)
   * Secuencia (Numeración exclusiva o compartida)
 
@@ -132,9 +132,7 @@ Que a su vez son clasificados como:
 * Exento: 2
 * Gravado: 3, 4, 5, 6, 8, 9
 
-El _IVA_ es un impuesto asociados al producto o servicio vendido/comprado. La alícuota IVA de un producto/servicios es siempre la misma.
-
-Para el _IVA_ no hay cambios en las reglas de aplicación o exención por cliente.
+El _IVA_ es un impuesto asociados al producto o servicio vendido/comprado. La alícuota IVA de un producto/servicio es siempre la misma, es decir que no hay cambios en las reglas de aplicación o exención por cliente.
 
 ## Otros tributos
 
@@ -152,20 +150,20 @@ Ejemplo de _Percepciones_ comunes son:
 * Percepción de IVA (Tipo Ninguno)
 * Percepción de Ingresos Brutos (Tipo Ninguno)
 
-Para algunas _percepciones_ pueden haber reglas de aplicación/exención, o diferentes alícuotas por cliente.
+Para algunas _percepciones_ pueden haber reglas de aplicación/exención o diferentes alícuotas por cliente.
 
 Sería útil indicar, cuando la jurisdicción del tributo sea Provincial o Municipal, a qué Provincia o Ciudad pertenece. Esto podría facilitar la automatización de reglas de aplicación. Aunque tal vez ya sea posible manejarlo manualmente con reglas de impuestos.
 
 ## Identificación de impuestos
 
-Para solicitar la autorización de una factura o para informarla en los libros de IVA, es necesario obtener diferentes subtotales a partir de los impuestos incluidos. Para esto es necesario clasificar e identificar los impuestos de forma precisa.
+Para solicitar la autorización de una factura o para informarla en los libros de IVA, es necesario obtener diferentes subtotales a partir de los impuestos involucrados. Para esto es necesario clasificar e identificar los impuestos de forma precisa.
 
 Algunos de los subtotales necesarios son:
 * Importe Neto no Gravado: sumatoria del importe total de las líneas cuyo IVA sea "No Gravado"
 * Importe Exento: sumatoria del importe total de las líneas cuyo IVA sea "Exento"
 * Importe Neto Gravado: sumatoria del importe neto de las líneas cuyo IVA sea "Gravado" (0% - 2,5% - 5% - 10,5% - 21% - 27%)
 * IVA: sumatoria del impuesto de las líneas cuyo IVA sea "Gravado"
-* Otros Tributos (Nacionales, Provinciales, Municipales, Internos, Otros): todos los impuestos que no sean IVA.
+* Otros Tributos (Nacionales, Provinciales, Municipales, Internos, Otros): todos los impuestos que no sean IVA
 * Importe de percepciones de impuestos Nacionales
 * Importe de percepciones de impuestos Provinciales
 * Importe de percepciones de impuestos Municipales
