@@ -168,3 +168,8 @@ Algunos de los subtotales necesarios son:
 * Importe de percepciones de impuestos Provinciales
 * Importe de percepciones de impuestos Municipales
 * Importe de impuestos internos
+
+# Reportes
+
+* Libro IVA Digital: https://www.afip.gob.ar/libro-iva-digital/ayuda/manuales.asp
+
