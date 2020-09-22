@@ -169,7 +169,28 @@ Algunos de los subtotales necesarios son:
 * Importe de percepciones de impuestos Municipales
 * Importe de impuestos internos
 
+# Otros datos
+
+## Monedas
+
+Cada divisa tiene un Código AFIP
+
+## Países
+
+Cada país tiene un Código AFIP
+
+## Unidades de medida
+
+Cada unidad de medida tiene un Código AFIP
+
+
 # Reportes
 
-* Libro IVA Digital: https://www.afip.gob.ar/libro-iva-digital/ayuda/manuales.asp
+## Libro IVA Digital
+https://www.afip.gob.ar/libro-iva-digital/ayuda/manuales.asp
 
+## Libro IVA Ventas
+
+## Libro IVA Compras
+
+## Ventas por Tipo de comprobante y Condición frente al IVA
