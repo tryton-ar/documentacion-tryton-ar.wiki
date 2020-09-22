@@ -88,12 +88,11 @@ Un _punto de venta fiscal_ es un agrupador de comprobantes.
 Los datos relevantes son:
 * Número
 * Tipo:
-  * Electrónico - Webservice
-  * Electrónico - Comprobante en línea
-  * Talonario manual (imprentas)
-  * Autoimpresor
+  * Electrónico
+  * Manual
   * Controlador fiscal
 * WS AFIP:
+  * None
   * wsfe: Mercado interno
   * wsfex: Exportación
   * wsbfe: Bono Fiscal
@@ -194,3 +193,10 @@ https://www.afip.gob.ar/libro-iva-digital/ayuda/manuales.asp
 ## Libro IVA Compras
 
 ## Ventas por Tipo de comprobante y Condición frente al IVA
+
+
+# Glosario:
+
+* AFIP: Administración Federal de Ingresos Públicos
+* IVA: Impuesto al Valor Agregado
+* Percepción: "cobro" anticipado de algún impuesto provincial o nacional en la factura
