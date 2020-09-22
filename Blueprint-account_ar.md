@@ -82,20 +82,20 @@ Compras
 
 ```
 ar_vat_regime = fields.Selection([
-    ('', 'Responsable Inscripto'),
-    ('', 'Sujeto Exento'),
-    ('', 'Consumidor Final'),
-    ('', 'Responsable Monotributo'),
-    ('', 'Sujeto No Categorizado'),
-    ('', 'Proveedor del Exterior'),
-    ('', 'Cliente del Exterior'),
+    ('RI', 'Responsable Inscripto'),
+    ('EX', 'Sujeto Exento'),
+    ('CF', 'Consumidor Final'),
+    ('MO', 'Responsable Monotributo'),
+    ('NC', 'Sujeto No Categorizado'),
+    ('PE', 'Proveedor del Exterior'),
+    ('CE', 'Cliente del Exterior'),
     ], 'VAT Regime')
 ```
 
 5. Add options to the **`type`** field in **`party.identifier`** model:
 ```
 ('ar_cuit', 'CUIT'),
-('ar_foreign', 'CUIT Country'),
+('ar_foreign', 'CUIT País'),
 ('ar_dni', 'DNI'),
 ```
 
@@ -115,7 +115,7 @@ ar_kind = fields.Selection([
 
 7. Add fields to **`account.journal`** model (this could be partially in a more generic module)
 ```
-invoice_types = fields.One2Many('account.journal.invoice.type', 'journal',
+invoice_types = fields.One2Many('account.journal.invoice_type', 'journal',
     'Invoice types')
 ar_pos_number = fields.Char('POS Number',
     states={'invisible': Eval('type') != 'revenue'})
@@ -127,7 +127,7 @@ ar_pos_type = fields.Selection([
     states={'invisible': Eval('type') != 'revenue'})
 ```
 
-8. New model "Journal Invoice type" **`account.journal.invoice.type`** (this could be in a more generic module)
+8. New model "Journal Invoice type" **`account.journal.invoice_type`** (this could be in a more generic module)
 
 ```
 journal = fields.Many2One('account.journal', 'Journal')
@@ -156,4 +156,4 @@ ar_invoice_type_kind = fields.Function(fields.Selection()):
 * if the journal has invoice types, then the `invoice_type` field is required (or could be always required in sales)
 * according to the customer's VAT regime (`ar_party_vat_regime`) we will obtain the correct invoice class (A, B, E, etc.)
 * according to the invoice class, the types of invoices in the journal are filtered (`ar_kind`)
-* once we have the invoice_type we can search the journal for the sequence to use (`account.journal.invoice.type`)
+* once we have the invoice_type we can search the journal for the sequence to use (`account.journal.invoice_type`)
